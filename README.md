@@ -1,252 +1,100 @@
-# <div align="center"><img src="https://media.giphy.com/media/hvRJCLFzcasrng815P/giphy.gif" width="30px"> Welcome to my GitHub!
-
-</div>
-
-<div  align="center" ><img width="180" height="120" alt="giphy" src="https://github.com/user-attachments/assets/44ec313c-4fc7-4f43-920d-752a90b1a096" /></div>
-
-
-
-
-
-<div align="center">
-
-## Hi, I'm **Atif Mazhar** 👋
-
-### Data Science & Machine Learning Engineer | AI Enthusiast | Open Source Contributor
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atif-mazhar-560283291/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AtifMazhar-01)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=firefox&logoColor=white)](https://atifmazhar-portfolio.space-z.ai/)
-
-</div>
-
----
-
-##  About Me
-
-Final-year **Computer Engineering student** at SPPU, Pune with hands-on experience in **Data Science and Machine Learning**.Proficient in Python, SQL, 
-PyTorch, and Scikit-learn, with experience in data preprocessing, model development, and end-to-end AI projects. Worked on computer 
-vision, time series forecasting, and completed a Data Science internship and certifications from DeepLearning.AI and IBM.  
-
-**Location:** Pune, Maharashtra 
-
----
-
-##  Contribution 
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/AtifMazhar-01/AtifMazhar-01/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/AtifMazhar-01/AtifMazhar-01/output/github-snake.svg"
-  />
-  <img
-    alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/AtifMazhar-01/AtifMazhar-01/output/github-snake.svg"
-  />
-</picture>
-
-
-##  Tech Stack
-
-<div align="center">
-
-### **Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-### **ML & Deep Learning**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-### **Data & Analytics**
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-### **Web & Deployment**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-
-### **Databases & Tools**
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
----
-
-## 🏆 Featured Projects
-
-<div align="center">
-
-### 🌟 Flagship Projects
-
-</div>
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-### 🥔 Potato Disease Classification
-**End-to-End Computer Vision Deployment**
-
-- Built CNN model using TensorFlow achieving **99% prediction confidence**
-- Deployed on AWS EC2 with TensorFlow Serving & Docker
-- FastAPI REST APIs + React Frontend
-- Production-style ML pipeline
-
-[![View](https://img.shields.io/badge/View%20Project-black?style=flat-square&logo=github)](https://github.com/AtifMazhar-01/potatoes-project)
-
-</td>
-<td width="33%" align="center">
-
-### 📈 Sales Forecasting System
-**Time Series & Predictive Modeling**
-
-- Trained on 24,000+ historical records (2000-2023)
-- Meta Prophet for daily price predictions
-- Automated pipeline with GitHub Actions
-- Streamlit dashboard for visualization
-
-[![View](https://img.shields.io/badge/View%20Project-black?style=flat-square&logo=github)](https://github.com/AtifMazhar-01/sales-forecasting-system)
-
-</td>
-<td width="33%" align="center">
-
-### 🚗 Vehicle Insurance
-**End-to-End Data Science Project**
-
-- Production-ready predictive modeling
-- Comprehensive feature engineering
-- Advanced model evaluation techniques
-- Real-world industry application
-
-[![View](https://img.shields.io/badge/View%20Project-black?style=flat-square&logo=github)](https://github.com/AtifMazhar-01/Vehicle-Insurance-Project)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 Data Science & Analytics Projects
-
-<div align="center">
-
-| Project | Description | Tech Stack |
-|---------|-------------|-----------|
-| **[E-Commerce Analytics](https://github.com/AtifMazhar-01/ecommerce-customer-behavior-analytics)** | Customer behavior analysis and insights | Python, Power BI, SQL |
-| **[Bike Prediction](https://github.com/AtifMazhar-01/BikePrediction-Project)** | ML project for bike rental demand forecasting | TensorFlow, Python |
-| **[Spam Mail Detection](https://github.com/AtifMazhar-01/Spam-Mail-Detection)** | Email classification system | Scikit-learn, NLP |
-| **[Credit Card Fraud Detection](https://github.com/AtifMazhar-01/credit-card-fraud-detection)** | Fraud detection on 6.3M+ transactions | Python, Scikit-learn |
-| **[Titanic Survival](https://github.com/AtifMazhar-01/Titanic-ML-Project)** | Classification model for survival prediction | Python, ML Algorithms |
-
-</div>
-
----
-
-## 🤖 MLOps & Pipeline Projects
-
-<div align="center">
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| **[MLOPS-ML-Pipeline](https://github.com/AtifMazhar-01/MLOPS-ML-Pipeline)** | End-to-end ML pipeline with DVC & AWS S3 | ![badge](https://img.shields.io/badge/DVC-blue?style=flat-square) 
-| **[MLOPS-CI](https://github.com/AtifMazhar-01/MLOPS-CI)** | Continuous Integration implementation | ![badge](https://img.shields.io/badge/CI%2FCD-red?style=flat-square) |
-| **[Mlops-Docker](https://github.com/AtifMazhar-01/Mlops-Docker)** | Docker containerization for ML projects | ![badge](https://img.shields.io/badge/Docker-blue?style=flat-square) |
-| **[MLOPS-MLFlow](https://github.com/AtifMazhar-01/MLOPS-MLFlow)** | Experiment tracking with MLFlow | ![badge](https://img.shields.io/badge/MLFlow-green?style=flat-square) |
-
-</div>
-
----
-
-## 📚 Certifications & Training
-
-<div align="center">
-
-| Certification | Provider | Focus Area |
-|--------------|----------|-----------|
-| 🏆 **Deep Learning Specialization** | DeepLearning.AI (Andrew Ng) | Neural Networks, CNNs, Sequence Models |
-| 🏆 **Machine Learning Foundations** | University of Washington | Supervised & Unsupervised Learning, Model Evaluation |
-| 🏆 **Data Science Foundations** | IBM & University of London | Statistics, Probability, Python for DS |
-| 🏆 **SQL for Data Analysis** | Udemy | Database Queries & Analysis |
-| 🏆 **Advanced Diploma** | Computer Applications | Excel, Tally & Office Tools |
-
-</div>
-
----
-
-## 📈 GitHub Activity
+<h1 align="center"><img src="https://media.giphy.com/media/hvRJCLFzcasrng815P/giphy.gif" width="30" alt="Waving hand"> Hi, I'm Atif Mazhar</h1>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AtifMazhar-01&theme=radical&hide_border=true" alt="GitHub Activity Graph" />
+  <img width="180" height="120" alt="Welcome to my GitHub profile" src="https://github.com/user-attachments/assets/44ec313c-4fc7-4f43-920d-752a90b1a096">
 </p>
 
+<p align="center">
+  <strong>Applied AI · Machine Learning · Data Science</strong><br>
+  Final-year Computer Engineering student at SPPU · Pune, India
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/atif-mazhar-560283291/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://atifmazhar-portfolio.space-z.ai/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://policyguide-ai.streamlit.app/"><strong>Try PolicyGuide</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/AtifMazhar-01/AgentGuard-Z"><strong>AgentGuard source</strong></a>
+</p>
 
----
+I build AI tools that let people check the evidence behind a result. In **PolicyGuide**, readers can trace an answer to the original insurance clause. In **AgentGuard**, an administrator can inspect the process behind a CPU spike before approving a response.
 
-## 🎯 Current Focus
+I’ve completed a data science internship and am looking for **AI and machine learning internships in Pune**.
 
-<div align="center">
+## Featured projects
 
-| 🔬 | 📊 | 🚀 | 💡 |
-|---|---|---|---|
-| **Advanced Deep Learning** | **Real-World Analytics** | **Production Deployments** | **Open Source** |
-| Exploring cutting-edge DL techniques | Building dashboards & insights | Scalable ML systems | Contributing & Mentoring |
+### PolicyGuide · Insurance document search and comparison
 
-</div>
+[Live demo](https://policyguide-ai.streamlit.app/) · [Source code](https://github.com/AtifMazhar-01/PolicyGuide) · [Retrieval pipeline](https://github.com/AtifMazhar-01/PolicyGuide/blob/main/src/rag_pipeline.py)
 
----
+Built a retrieval-augmented generation (RAG) app that searches **238 pages across five insurance documents**. Readers can compare two policies, search the full library or upload documents for their own session.
 
-## 📞 Connect With Me
+- Combined FAISS semantic search and BM25 keyword search using Reciprocal Rank Fusion. A cross-encoder reranks passages before Gemini generates a cited explanation.
+- Recovered clauses split across page boundaries. In a 10-case development check, hybrid retrieval found the target page in the top five for **10 of 10 cases**, compared with **9 of 10** for semantic search alone.
 
-<div align="center">
+> **Try it** — Select *Easy Health* and ask “What is the waiting period for pre-existing diseases?” The first result joins the exclusion on page 24 with the duration on page 25.
 
-### Let's Connect!
+### AgentGuard · AI-assisted server monitoring
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/atif-mazhar-560283291/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-100000?style=for-the-badge&logo=github)](https://github.com/AtifMazhar-01)
+[Source code](https://github.com/AtifMazhar-01/AgentGuard-Z) · *In development · Python · AWS EC2 · Isolation Forest · Streamlit*
 
-</div>
+I’m building a monitoring tool that helps an administrator move from an unusual server metric to a specific process and a proposed response.
 
----
+- I collect CPU, memory, disk, network and process data from EC2. I combine Isolation Forest scores with monitoring rules to flag unusual activity.
+- The dashboard shows the incident, likely cause and suggested action. An administrator approves the response before the executor runs it.
 
-## 🤝 Open to Collaboration
+> **Demo workflow** — Start a controlled CPU stress test, identify the process behind the spike, approve stopping it and check the next readings for recovery.
 
-<div align="center">
+## More projects
 
-✨ **I'm always interested in:**
+| Project | What I built |
+|---|---|
+| [Sales Forecasting System](https://github.com/AtifMazhar-01/sales-forecasting-system) | Trained Prophet on 24,000+ historical records to forecast daily prices. Automated the workflow with GitHub Actions and displayed forecasts in Streamlit. |
+| [Potato Disease Classification](https://github.com/AtifMazhar-01/potatoes-project) | Deployed a TensorFlow image classifier on AWS EC2 using TensorFlow Serving, Docker, FastAPI and a React frontend. |
+| [Vehicle Insurance](https://github.com/AtifMazhar-01/Vehicle-Insurance-Project) | Built a predictive modeling pipeline covering data preparation, feature engineering and model evaluation. |
+| [Credit Card Fraud Detection](https://github.com/AtifMazhar-01/credit-card-fraud-detection) | Explored fraud detection on more than 6.3 million transactions using Python and scikit-learn. |
+| [E-Commerce Analytics](https://github.com/AtifMazhar-01/ecommerce-customer-behavior-analytics) | Analyzed customer purchasing behavior using SQL, Python and Power BI. |
 
-- 🤖 ML & Deep Learning projects
-- 📊 Data Science & Analytics work
-- 🚀 Production ML deployments
-- 💡 Open-source contributions
-- 📚 Knowledge sharing & mentoring
+<details>
+<summary><strong>More machine learning and MLOps repositories</strong></summary>
 
-### **Let's build something amazing together!** 🚀
+- **Machine learning** · [Bike rental demand](https://github.com/AtifMazhar-01/BikePrediction-Project) · [Spam email detection](https://github.com/AtifMazhar-01/Spam-Mail-Detection) · [Titanic survival prediction](https://github.com/AtifMazhar-01/Titanic-ML-Project)
+- **MLOps** · [DVC and AWS S3 pipeline](https://github.com/AtifMazhar-01/MLOPS-ML-Pipeline) · [Experiment tracking with MLflow](https://github.com/AtifMazhar-01/MLOPS-MLFlow) · [Continuous integration](https://github.com/AtifMazhar-01/MLOPS-CI) · [Docker](https://github.com/AtifMazhar-01/Mlops-Docker)
 
-</div>
+</details>
 
-X
+## Technical toolkit
 
----
+| Area | Tools and techniques |
+|---|---|
+| Languages | Python, SQL, C++ |
+| Generative AI and retrieval | Gemini, LangChain, LlamaIndex, FAISS, BM25, cross-encoder reranking |
+| Machine learning | PyTorch, TensorFlow, scikit-learn, Prophet, ONNX Runtime |
+| Data and analytics | pandas, NumPy, Matplotlib, Power BI, MySQL, MongoDB |
+| Applications and deployment | FastAPI, Streamlit, React, Docker, AWS EC2 and S3 |
+| ML workflows | Git, GitHub Actions, MLflow, DVC |
 
-<div align="center">
+<details>
+<summary><strong>Certifications and training</strong></summary>
 
-### ⭐ If you find my work helpful, don't forget to star my repositories!
+| Program | Provider or focus |
+|---|---|
+| Deep Learning Specialization | DeepLearning.AI |
+| Machine Learning Foundations | University of Washington |
+| Data Science Foundations | IBM and University of London |
+| SQL for Data Analysis | Udemy |
+| Advanced Diploma in Computer Applications | Excel, Tally and office tools |
 
-**Made by Atif Mazhar**
+</details>
 
-</div>
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AtifMazhar-01/AtifMazhar-01/output/github-snake-dark.svg">
+  <img alt="Animated GitHub contribution history for Atif Mazhar" src="https://raw.githubusercontent.com/AtifMazhar-01/AtifMazhar-01/output/github-snake.svg">
+</picture>
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AtifMazhar-01&amp;theme=radical&amp;hide_border=true" alt="Atif Mazhar's GitHub activity graph">
+</p>
